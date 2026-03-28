@@ -39,6 +39,27 @@ Asegúrate de que el Router sea **V2 Compatible** (Uniswap V2 Fork) y agrégalo 
 - **Hybrid V3 Scanner**: Compara precios entre Uniswap V3 y Routers V2.
 - **Ultra-Sniper**: Escaneo masivo de 30 tokens secundarios.
 
+## 🚀 Actualización Marzo 2026: Shadow-Pro V5 & Combat Sniper
+Se han implementado y testeado con éxito tres nuevos motores de arbitraje avanzados (ubicados en `/core`):
+
+### 1. `mev_shadow_pro_v5_broadcast.js` (Bot de Producción)
+*   **Lectura WSS:** Utiliza WebSockets para reducir la latencia de escaneo.
+*   **Multi-Broadcasting:** Inyecta la transacción firmada simultáneamente a 4 RPCs (Alchemy, Infura, QuickNode y Cloudflare Relay).
+*   **Filtrado de Gas Real:** Calcula el coste en Gwei dinámicamente y solo dispara si el Profit Bruto supera el gasto de gas estimado (450,000 unidades).
+
+### 2. `mev_force_cycle_test.js` (Test de Estrés de Ciclo)
+*   Forzó la ejecución de Flash Loans incluso con spread negativo (hasta -0.05 WPOL) para validar el circuito completo del Smart Contract.
+*   Utilizó el contrato tolerante a pérdidas (`0xfd4a99a098C933D0DcA4486AA4f28BC3C8418103`) fondeado con reservas propias.
+
+### 3. `mev_final_combat_sniper.js` (Sniper de Combate MEV)
+*   **Bypass de Simulación:** Firma y envía transacciones "a ciegas" para evitar que los RPCs bloqueen la ejecución por simulaciones fallidas.
+*   **Soborno Agresivo (PGA):** Inyecta un soborno fijo de **500 Gwei** (`maxPriorityFeePerGas`) para garantizar la prioridad absoluta en el bloque de Polygon.
+*   **Forense (BLACK BOX):** Genera un log JSON detallado con latencias de escaneo, firma, broadcast y confirmación, además de los costes de gas exactos.
+
+**Resultados del Test de Combate:**
+*   La arquitectura de inyección múltiple y firma local funciona perfectamente (latencia de inyección < 1s).
+*   El cuello de botella actual es el tiempo de escaneo del RPC WSS (~6 segundos), lo que provoca que las oportunidades detectadas se vuelvan obsoletas antes de ser minadas (resultando en `REVERT_ONCHAIN`).
+*   **Próximos pasos recomendados:** Implementar un nodo local (Erigon/Bor) para reducir el `scan_time` a < 20ms y migrar los préstamos flash a AAVE V3 o Uniswap V3 para mayor disponibilidad de liquidez en tokens exóticos.
 
 ---
 **Desarrollado para:** correo11011correo-netizen
