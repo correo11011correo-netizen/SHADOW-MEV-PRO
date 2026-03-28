@@ -1,0 +1,138 @@
+🚀 Motor Híbrido V3 Expanded iniciado en segundo plano. Escaneando 9 tokens en bucle infinito...
+
+[2026-03-28T16:02:00.555Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.014959 WPOL (0.1496%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.006818 WPOL (0.0682%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | USDC.e     | Net: -0.004711 WPOL (-0.0471%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | LINK       | Net: -0.006451 WPOL (-0.0645%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | WETH       | Net: -0.008320 WPOL (-0.0832%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.014958959534206355"
+}
+
+[2026-03-28T16:02:50.756Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.014959 WPOL (0.1496%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.006818 WPOL (0.0682%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | LINK       | Net: -0.006451 WPOL (-0.0645%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | USDC.e     | Net: -0.007239 WPOL (-0.0724%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | WETH       | Net: -0.007481 WPOL (-0.0748%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.014958959534206355"
+}
+
+[2026-03-28T16:03:39.081Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.014959 WPOL (0.1496%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.006818 WPOL (0.0682%)
+⚠️ [2-HOP] UniV3_0.3%->QuickV3                 | USDC.e     | Net: -0.008676 WPOL (-0.0868%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | USDC.e     | Net: -0.008924 WPOL (-0.0892%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | LINK       | Net: -0.009866 WPOL (-0.0987%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.014958959534206355"
+}
+
+[2026-03-28T16:04:27.203Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.014959 WPOL (0.1496%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.006818 WPOL (0.0682%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | USDC.e     | Net: -0.007702 WPOL (-0.0770%)
+⚠️ [3-HOP] UniV3_0.05%->QuickV3->UniV3_0.05%   | USDT-WETH  | Net: -0.008187 WPOL (-0.0819%)
+⚠️ [2-HOP] UniV3_0.3%->QuickV3                 | USDC.e     | Net: -0.008676 WPOL (-0.0868%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.014958959534206355"
+}
+
+[2026-03-28T16:05:15.049Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.014959 WPOL (0.1496%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.006818 WPOL (0.0682%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | USDT       | Net: -0.003796 WPOL (-0.0380%)
+⚠️ [3-HOP] UniV3_0.05%->QuickV3->UniV3_0.05%   | USDT-WETH  | Net: -0.009971 WPOL (-0.0997%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | USDC.e     | Net: -0.010749 WPOL (-0.1075%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.014958959534206355"
+}
+
+[2026-03-28T16:06:03.001Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.008134 WPOL (0.0813%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.000263 WPOL (0.0026%)
+⚠️ [3-HOP] UniV3_0.05%->QuickV3->UniV3_0.05%   | USDT-WETH  | Net: -0.010642 WPOL (-0.1064%)
+⚠️ [2-HOP] QuickV3->UniV3_0.05%                | USDT       | Net: -0.011096 WPOL (-0.1110%)
+⚠️ [2-HOP] UniV3_0.3%->UniV3_0.05%             | USDC.e     | Net: -0.011515 WPOL (-0.1152%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.008133615341612707"
+}
+
+[2026-03-28T16:06:50.632Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.008134 WPOL (0.0813%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.000263 WPOL (0.0026%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | USDC.e     | Net: -0.010643 WPOL (-0.1064%)
+⚠️ [2-HOP] QuickV3->UniV3_0.05%                | USDT       | Net: -0.011215 WPOL (-0.1121%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | WETH       | Net: -0.011704 WPOL (-0.1170%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.008133615341612707"
+}
+
+[2026-03-28T16:07:38.373Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.008134 WPOL (0.0813%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.000263 WPOL (0.0026%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | WETH       | Net: -0.006266 WPOL (-0.0627%)
+⚠️ [2-HOP] SushiV2->QuickV3                    | WETH       | Net: -0.010425 WPOL (-0.1042%)
+⚠️ [2-HOP] UniV3_0.05%->QuickV3                | USDC.e     | Net: -0.010988 WPOL (-0.1099%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.008133615341612707"
+}
+
+[2026-03-28T16:08:26.504Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
+🔥💰 [2-HOP] ApeV2->QuickV3                      | CRV        | Net: 0.008134 WPOL (0.0813%)
+🔥💰 [2-HOP] ApeV2->UniV3_0.3%                   | CRV        | Net: 0.000263 WPOL (0.0026%)
+⚠️ [3-HOP] UniV3_0.05%->QuickV3->QuickV3       | USDC.e-WETH | Net: -0.007605 WPOL (-0.0760%)
+⚠️ [3-HOP] UniV3_0.05%->QuickV3->UniV3_0.05%   | USDC.e-WETH | Net: -0.008065 WPOL (-0.0806%)
+⚠️ [3-HOP] UniV3_0.05%->UniV3_0.05%->QuickV3   | USDC.e-WETH | Net: -0.008344 WPOL (-0.0834%)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "type": "2-HOP",
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "profit": "0.008133615341612707"
+}
+
+[2026-03-28T16:09:14.471Z] 🔱 GOD MODE V3 EXPANDED: INICIANDO CICLO
