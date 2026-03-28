@@ -1,0 +1,301 @@
+🚀 SHADOW-PRO V5: Motor WSS + Multi-Broadcast Iniciado.
+
+[2026-03-28T16:33:57.995Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090064 WPOL (200.141821068 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.183120 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "200.141821068",
+  "net_profit": -0.1831200741886443,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:34:07.568Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.093113 WPOL (206.917090608 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.162170 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "206.917090608",
+  "net_profit": -0.1621695940512935,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:34:15.844Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.093390 WPOL (207.533635628 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->ApeV2 | Profit Neto: -0.159376 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "207.533635628",
+  "net_profit": -0.15937577550639087,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:34:29.178Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.093031 WPOL (206.735209586 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.169557 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "206.735209586",
+  "net_profit": -0.169557317272598,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:34:37.732Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.091674 WPOL (203.719090342 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.165677 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "203.719090342",
+  "net_profit": -0.16567721652326572,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:34:46.135Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090950 WPOL (202.111088988 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.178182 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "202.111088988",
+  "net_profit": -0.17818202595237548,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:34:54.702Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090235 WPOL (200.521421386 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.173707 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "200.521421386",
+  "net_profit": -0.1737066070580251,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:03.307Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090404 WPOL (200.898369176 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.174463 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "200.898369176",
+  "net_profit": -0.1744627941972386,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:12.220Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.093266 WPOL (207.258100726 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.177325 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "207.258100726",
+  "net_profit": -0.1773246733947386,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:20.811Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.094072 WPOL (209.048510598 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.178784 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "209.048510598",
+  "net_profit": -0.17878362821713675,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:29.255Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.094710 WPOL (210.467106932 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.179422 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "210.467106932",
+  "net_profit": -0.17942199656743674,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:38.044Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.097564 WPOL (216.80791645 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.183238 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "216.80791645",
+  "net_profit": -0.18323798692263993,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:46.091Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.096891 WPOL (215.31434209 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.183245 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "215.31434209",
+  "net_profit": -0.18324533065315532,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:35:54.304Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.097115 WPOL (215.812069734 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.183469 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "215.812069734",
+  "net_profit": -0.1834693080929553,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:02.949Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.095764 WPOL (212.809034234 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.182118 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "212.809034234",
+  "net_profit": -0.18211794211795532,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:11.379Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.094572 WPOL (210.159186032 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.184586 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "210.159186032",
+  "net_profit": -0.18458562320297361,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:20.503Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.092902 WPOL (206.449230972 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.182916 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "206.449230972",
+  "net_profit": -0.18291614342597362,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:28.319Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090966 WPOL (202.146521304 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.180980 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "202.146521304",
+  "net_profit": -0.1809799240753736,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:36.644Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090562 WPOL (201.249221648 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.180576 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "201.249221648",
+  "net_profit": -0.1805761392301736,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:44.854Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090992 WPOL (202.204113384 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.181006 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "202.204113384",
+  "net_profit": -0.18100584051137358,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:36:52.519Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090380 WPOL (200.845202888 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.180394 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "200.845202888",
+  "net_profit": -0.1803943307881736,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:37:01.095Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090853 WPOL (201.896042566 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.180867 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "201.896042566",
+  "net_profit": -0.1808672086432736,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:37:08.244Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090953 WPOL (202.117864182 Gwei)
+⚪ Mejor oportunidad: QuickV3->UniV3_0.05% | Profit Neto: -0.136519 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "202.117864182",
+  "net_profit": -0.13651883735872586,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:37:17.052Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090821 WPOL (201.82352757 Gwei)
+⚪ Mejor oportunidad: UniV3_0.05%->QuickV3 | Profit Neto: -0.180835 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "201.82352757",
+  "net_profit": -0.1808345768950736,
+  "nodes_used": 4,
+  "wss_active": true
+}
+
+[2026-03-28T16:37:24.943Z] 🦅 SHADOW-PRO V5 (WSS + RELAY): ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.090516 WPOL (201.145559276 Gwei)
+⚪ Mejor oportunidad: QuickV3->UniV3_0.05% | Profit Neto: -0.137076 WPOL (Gas caro)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "201.145559276",
+  "net_profit": -0.13707616407208936,
+  "nodes_used": 4,
+  "wss_active": true
+}
