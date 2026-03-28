@@ -1,0 +1,64 @@
+🚀 SHADOW-PRO V4: Motor de Producción iniciado con filtrado de Gas dinámico.
+
+[2026-03-28T16:13:31.021Z] 🦅 SHADOW-PRO V4: ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.095591 WPOL (212.42489722 Gwei)
+⚪ Mejor oportunidad: ApeV2->QuickV3 | Profit Bruto: 0.010142 | Neto: -0.085450 (NO RENTABLE)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "212.42489722",
+  "gasCostWPOL": 0.095591203749,
+  "top_net_profit": -0.085449595008081,
+  "top_route": "ApeV2->QuickV3"
+}
+
+[2026-03-28T16:13:53.973Z] 🦅 SHADOW-PRO V4: ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.097527 WPOL (216.726058154 Gwei)
+⚪ Mejor oportunidad: ApeV2->QuickV3 | Profit Bruto: 0.010142 | Neto: -0.087385 (NO RENTABLE)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "216.726058154",
+  "gasCostWPOL": 0.0975267261693,
+  "top_net_profit": -0.087385117428381,
+  "top_route": "ApeV2->QuickV3"
+}
+
+[2026-03-28T16:14:15.565Z] 🦅 SHADOW-PRO V4: ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.104209 WPOL (231.575186626 Gwei)
+⚪ Mejor oportunidad: ApeV2->QuickV3 | Profit Bruto: 0.010142 | Neto: -0.094067 (NO RENTABLE)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "231.575186626",
+  "gasCostWPOL": 0.1042088339817,
+  "top_net_profit": -0.094067225240781,
+  "top_route": "ApeV2->QuickV3"
+}
+
+[2026-03-28T16:14:37.027Z] 🦅 SHADOW-PRO V4: ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.106412 WPOL (236.47161498 Gwei)
+⚪ Mejor oportunidad: ApeV2->QuickV3 | Profit Bruto: 0.010142 | Neto: -0.096271 (NO RENTABLE)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "236.47161498",
+  "gasCostWPOL": 0.106412226741,
+  "top_net_profit": -0.09627061800008099,
+  "top_route": "ApeV2->QuickV3"
+}
+
+[2026-03-28T16:14:58.593Z] 🦅 SHADOW-PRO V4: ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.105499 WPOL (234.441874188 Gwei)
+⚪ Mejor oportunidad: ApeV2->QuickV3 | Profit Bruto: 0.010142 | Neto: -0.095357 (NO RENTABLE)
+
+--- BLACK BOX / RAW LOGS ---
+{
+  "gasPriceGwei": "234.441874188",
+  "gasCostWPOL": 0.1054988433846,
+  "top_net_profit": -0.095357234643681,
+  "top_route": "ApeV2->QuickV3"
+}
+
+[2026-03-28T16:15:20.036Z] 🦅 SHADOW-PRO V4: ESCANEANDO PROFIT REAL...
+⛽ Gas Estimado: 0.108300 WPOL (240.665746236 Gwei)
