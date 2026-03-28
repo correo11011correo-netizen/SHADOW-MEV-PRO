@@ -1,0 +1,86 @@
+🦅 SHADOW-GLOBAL V6.1: MEGA-SCANNER (DETALLE TOTAL)
+--------------------------------------------------
+
+[2026-03-28T17:06:06.614Z] 👁️  ESCANEO INMENSO INICIADO (20 TOKENS)
+📊 TOP 3 OPORTUNIDADES DETECTADAS:
+ 1. ApeV2->UniV3_0.05%        | USDT     | Profit: -0.00020202 WPOL
+ 2. ApeV2->UniV3_0.05%        | USDC.e   | Profit: -0.00024083 WPOL
+ 3. ApeV2->UniV3_0.05%        | WBTC     | Profit: -0.01386168 WPOL
+
+--- BLACK BOX / RAW LOGS (SCAN CYCLE) ---
+{
+  "token": "USDT",
+  "responses": [
+    {
+      "dex": "SushiV2",
+      "res": "9272"
+    },
+    {
+      "dex": "ApeV2",
+      "res": "9296"
+    }
+  ]
+}
+
+[2026-03-28T17:06:10.735Z] 👁️  ESCANEO INMENSO INICIADO (20 TOKENS)
+📊 TOP 3 OPORTUNIDADES DETECTADAS:
+ 1. ApeV2->UniV3_0.05%        | USDT     | Profit: -0.00020202 WPOL
+ 2. SushiV2->ApeV2            | AAVE     | Profit: -0.00021666 WPOL
+ 3. ApeV2->UniV3_0.05%        | DAI      | Profit: -0.00021987 WPOL
+
+--- BLACK BOX / RAW LOGS (SCAN CYCLE) ---
+{
+  "token": "USDT",
+  "responses": [
+    {
+      "dex": "SushiV2",
+      "res": "9272"
+    },
+    {
+      "dex": "ApeV2",
+      "res": "9296"
+    }
+  ]
+}
+
+[2026-03-28T17:06:14.127Z] 👁️  ESCANEO INMENSO INICIADO (20 TOKENS)
+📊 TOP 3 OPORTUNIDADES DETECTADAS:
+ 1. ApeV2->UniV3_0.05%        | USDT     | Profit: -0.00020202 WPOL
+ 2. ApeV2->UniV3_0.05%        | DAI      | Profit: -0.00021987 WPOL
+ 3. ApeV2->UniV3_0.05%        | USDC.e   | Profit: -0.00024083 WPOL
+
+--- BLACK BOX / RAW LOGS (SCAN CYCLE) ---
+{
+  "token": "USDT",
+  "responses": [
+    {
+      "dex": "SushiV2",
+      "res": "9272"
+    },
+    {
+      "dex": "ApeV2",
+      "res": "9296"
+    }
+  ]
+}
+
+[2026-03-28T17:06:17.669Z] 👁️  ESCANEO INMENSO INICIADO (20 TOKENS)
+📊 TOP 3 OPORTUNIDADES DETECTADAS:
+ 1. ApeV2->UniV3_0.05%        | USDT     | Profit: -0.00020093 WPOL
+ 2. ApeV2->UniV3_0.05%        | DAI      | Profit: -0.00021987 WPOL
+ 3. ApeV2->UniV3_0.05%        | USDC.e   | Profit: -0.00024083 WPOL
+
+--- BLACK BOX / RAW LOGS (SCAN CYCLE) ---
+{
+  "token": "USDT",
+  "responses": [
+    {
+      "dex": "SushiV2",
+      "res": "9272"
+    },
+    {
+      "dex": "ApeV2",
+      "res": "9296"
+    }
+  ]
+}
