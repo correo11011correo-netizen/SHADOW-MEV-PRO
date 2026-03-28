@@ -1,0 +1,13 @@
+{
+  "transaction_id": "0xe2f089ebed66236684444cc6ea92428ac25555bec1012b914793a2690ebe092a",
+  "status": "SUCCESS",
+  "network": "Polygon Mainnet",
+  "block": 84794348,
+  "gas_used": "261724",
+  "latency_ms": 5902,
+  "contract_deployed": "0x6cE820d7ED0c8c8cE9BFB4B5D2d39c6405Af23a6",
+  "lender": "Balancer V2 Vault",
+  "loan_amount": "10 WMATIC",
+  "reserve_spent": "Aprox 0.05 WMATIC",
+  "timestamp": "2026-03-28T14:45:00Z"
+}
