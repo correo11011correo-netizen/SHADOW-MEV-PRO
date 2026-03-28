@@ -30,14 +30,14 @@ Asegúrate de que el Router sea **V2 Compatible** (Uniswap V2 Fork) y agrégalo 
 
 ## 📈 Análisis de Liquidez y Estrategia Híbrida
 - **Slippage:** Operaciones de 10 WPOL sufren un impacto de ~1.16% en pools V2.
-- **Uniswap V3:** La inclusión de V3 (Quoter) ha mejorado la eficiencia, reduciendo el spread negativo al **-0.36%** en el par WPOL-USDC.e.
-- **Pares Top:** Los pares más rentables para monitoreo son **WETH/WPOL**, **USDC.e/WPOL** y **WBTC/WPOL** cruzando **UniV3 -> SushiV2**.
-- **Tokens Volátiles:** Se han integrado PENDLE, AAVE y LINK para capturar picos de volatilidad.
+- **Uniswap V3 & QuickSwap V3:** La integración de pools de baja comisión (**0.05%**) ha sido la clave del éxito, reduciendo el spread negativo al **-0.0069%** (Zona de Sniper).
+- **Ruta de Oro:** El par **WETH** cruzando **ApeV2 -> UniV3_0.05%** es actualmente el objetivo más rentable detectado.
+- **Rutas Triangulares:** Se ha validado que rutas de 3 saltos entre UniV3 y QuickV3 son viables con spreads de -0.06%.
 
 ## 🚀 Motores Híbridos
-- **Hybrid V3 Scanner (`mev_hybrid_v3_scanner.js`)**: Compara precios entre Uniswap V3 y Routers V2 (Sushi/Ape) en tiempo real. Es el motor más cercano al profit hoy.
+- **God Mode V2 (`mev_god_mode_v2.js`)**: El escáner más preciso hasta la fecha. Integra V2, UniV3 (múltiples fees) y QuickSwap V3 (Algebra) con lógica de 2 y 3 saltos.
+- **Hybrid V3 Scanner**: Compara precios entre Uniswap V3 y Routers V2.
 - **Ultra-Sniper**: Escaneo masivo de 30 tokens secundarios.
-- **Step-Scanner**: Ejecución quirúrgica ciclo a ciclo para análisis forense de logs.
 
 
 ---
