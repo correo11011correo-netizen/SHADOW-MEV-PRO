@@ -1,0 +1,34 @@
+🤖 SNIPER TEST 2-HITS INICIADO.
+⚠️  EL BOT DISPARARÁ EN CUANTO EL RETORNO DEL FLASH LOAN SEA POSITIVO (+).
+
+[2026-03-28T16:21:26.421Z] 👁️  ESCANEO BUSCANDO RETORNO POSITIVO (PROFIT BRUTO > 0)
+
+🔥 OPORTUNIDAD POSITIVA DETECTADA: +0.006891 WPOL
+👉 Ruta: SushiV2->QuickV3 | Pair: CRV
+🚀 DISPARANDO HIT #1 DE 2...
+⏳ TX Enviada: 0xec7c6e8dd92f1aae7a4762ffaacfe5e596913f19b41ff5dca9d38cf66de02c66
+❌ DISPARO FALLIDO (REVERT O OTRO BOT): transaction failed [ See: https://links.ethers.org...
+
+--- BLACK BOX / RAW LOGS (FAILED) ---
+{
+  "trigger": 1,
+  "route": "SushiV2->QuickV3",
+  "error": "REVERT"
+}
+
+[2026-03-28T16:21:57.945Z] 👁️  ESCANEO BUSCANDO RETORNO POSITIVO (PROFIT BRUTO > 0)
+
+🔥 OPORTUNIDAD POSITIVA DETECTADA: +0.006891 WPOL
+👉 Ruta: SushiV2->QuickV3 | Pair: CRV
+🚀 DISPARANDO HIT #2 DE 2...
+⏳ TX Enviada: 0x7f85c5221b7565a18b3f46b5fe16fc9775d3ae5d11683e38ccdd1372413a69b8
+❌ DISPARO FALLIDO (REVERT O OTRO BOT): transaction failed [ See: https://links.ethers.org...
+
+--- BLACK BOX / RAW LOGS (FAILED) ---
+{
+  "trigger": 2,
+  "route": "SushiV2->QuickV3",
+  "error": "REVERT"
+}
+
+✅ LÍMITE DE 2 DISPAROS ALCANZADO. BOT DETENIDO.
