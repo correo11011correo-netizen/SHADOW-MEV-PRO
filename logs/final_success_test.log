@@ -1,0 +1,34 @@
+🤖 TEST DE CICLO FORZADO INICIADO.
+⚠️  DISPARARÁ INCLUSO EN NEGATIVO (Hasta -0.05 spread) PARA TESTEAR EL FLASH LOAN DE PRINCIPIO A FIN.
+
+[2026-03-28T16:43:16.132Z] 🦅 TEST FORZADO: BUSCANDO CUALQUIER RUTA VÁLIDA...
+
+🔥 RUTA ENCONTRADA (Forzando Ejecución aunque pierda gas/spread):
+👉 Ruta: SushiV2->ApeV2 | Pair: CRV | Spread Bruto: 0.005276 WPOL
+🚀 DISPARANDO HIT #1 DE 2...
+✍️  Firmando TX localmente...
+❌ DISPARO FALLIDO (REVERT O OTRO BOT). Intentando de nuevo si quedan hits...
+
+--- BLACK BOX / RAW LOGS (FAILED) ---
+{
+  "trigger": 1,
+  "route": "SushiV2->ApeV2",
+  "error": "REVERT_OR_TIMEOUT"
+}
+
+[2026-03-28T16:43:22.652Z] 🦅 TEST FORZADO: BUSCANDO CUALQUIER RUTA VÁLIDA...
+
+🔥 RUTA ENCONTRADA (Forzando Ejecución aunque pierda gas/spread):
+👉 Ruta: SushiV2->ApeV2 | Pair: CRV | Spread Bruto: 0.005276 WPOL
+🚀 DISPARANDO HIT #2 DE 2...
+✍️  Firmando TX localmente...
+❌ DISPARO FALLIDO (REVERT O OTRO BOT). Intentando de nuevo si quedan hits...
+
+--- BLACK BOX / RAW LOGS (FAILED) ---
+{
+  "trigger": 2,
+  "route": "SushiV2->ApeV2",
+  "error": "REVERT_OR_TIMEOUT"
+}
+
+✅ LÍMITE DE 2 DISPAROS ALCANZADO. TEST DE ESTRÉS FINALIZADO.
