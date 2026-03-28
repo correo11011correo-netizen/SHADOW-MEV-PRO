@@ -1,0 +1,34 @@
+🤖 BOT TEST AUTO-DISPARO INICIADO EN TU SMART CONTRACT PRINCIPAL (0x36b...)
+⚠️  ATENCIÓN: CUALQUIER PROFIT > 0 DISPARARÁ LA TX HASTA UN MÁXIMO DE 2 VECES, SIN IMPORTAR EL GASTO DE GAS.
+
+[2026-03-28T16:09:56.999Z] 👁️  ESCANEO ACTIVO...
+
+🔥 OPORTUNIDAD DINÁMICA ENCONTRADA: +0.008133615341612707 WPOL
+👉 Ruta: ApeV2->QuickV3 | Pair: CRV
+🚀 DISPARO #1 DE 2 EN CURSO...
+⏳ TX Enviada: 0x46689dcd5d1b934cab993c26fea2ef394c373ac57786871ada8cf96fa28e8ea8
+❌ EJECUCIÓN FALLIDA O REVERTIDA: transaction failed [ See: https://links.ethers.org/v5-errors-CALL_EXCEPTION ] (transactionHash="0x46...
+
+--- BLACK BOX / RAW LOGS (FAILED) ---
+{
+  "trigger": 1,
+  "route": "ApeV2->QuickV3",
+  "pair": "CRV",
+  "error": "REVERT_OR_GAS_LOSS"
+}
+
+🔥 OPORTUNIDAD DINÁMICA ENCONTRADA: +0.000263415860621255 WPOL
+👉 Ruta: ApeV2->UniV3_0.3% | Pair: CRV
+🚀 DISPARO #2 DE 2 EN CURSO...
+⏳ TX Enviada: 0xd37a2a3aed0ac32ab426947c9932423121af4e7c337db24579c2bc2ead85dfbf
+❌ EJECUCIÓN FALLIDA O REVERTIDA: transaction failed [ See: https://links.ethers.org/v5-errors-CALL_EXCEPTION ] (transactionHash="0xd3...
+
+--- BLACK BOX / RAW LOGS (FAILED) ---
+{
+  "trigger": 2,
+  "route": "ApeV2->UniV3_0.3%",
+  "pair": "CRV",
+  "error": "REVERT_OR_GAS_LOSS"
+}
+
+✅ LÍMITE ALCANZADO: 2 DISPAROS TEST COMPLETADOS. SALIENDO DEL SCRIPT.
