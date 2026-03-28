@@ -28,10 +28,17 @@ Asegúrate de que el Router sea **V2 Compatible** (Uniswap V2 Fork) y agrégalo 
 "NombreDEX": "0xDIRECCION_DEL_ROUTER"
 ```
 
-## 📈 Análisis de Liquidez (Lecciones Aprendidas)
-- **Slippage:** Operaciones de 10 WPOL sufren un impacto de ~1.16% en pools secundarios. 
-- **Pares Top:** Los pares más cercanos al profit real hoy son **WETH/WPOL** y **DAI/WPOL** entre Sushi y ApeSwap.
-- **Costo de Operación:** Se recomienda mantener un mínimo de **5 POL** en la wallet `0x28B4...` para cubrir gas de intentos fallidos a alta velocidad.
+## 📈 Análisis de Liquidez y Estrategia Híbrida
+- **Slippage:** Operaciones de 10 WPOL sufren un impacto de ~1.16% en pools V2.
+- **Uniswap V3:** La inclusión de V3 (Quoter) ha mejorado la eficiencia, reduciendo el spread negativo al **-0.36%** en el par WPOL-USDC.e.
+- **Pares Top:** Los pares más rentables para monitoreo son **WETH/WPOL**, **USDC.e/WPOL** y **WBTC/WPOL** cruzando **UniV3 -> SushiV2**.
+- **Tokens Volátiles:** Se han integrado PENDLE, AAVE y LINK para capturar picos de volatilidad.
+
+## 🚀 Motores Híbridos
+- **Hybrid V3 Scanner (`mev_hybrid_v3_scanner.js`)**: Compara precios entre Uniswap V3 y Routers V2 (Sushi/Ape) en tiempo real. Es el motor más cercano al profit hoy.
+- **Ultra-Sniper**: Escaneo masivo de 30 tokens secundarios.
+- **Step-Scanner**: Ejecución quirúrgica ciclo a ciclo para análisis forense de logs.
+
 
 ---
 **Desarrollado para:** correo11011correo-netizen
