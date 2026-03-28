@@ -1,0 +1,85 @@
+
+⚔️  MEV COMBAT SNIPER INICIADO: BUSCANDO "MÍNIMO POSITIVO" (> 0 WPOL)
+⛽  SOBORNO DE 500 GWEI | CONTRATO TOLERANTE AL GASTO | MULTI-BROADCASTING (4 NODOS) | BYPASS SIMULACIÓN
+
+.
+
+[2026-03-28T16:49:14.200Z] 🎯 MÍNIMO POSITIVO DETECTADO!
+👉 Ruta: SushiV2->QuickV3 | Pair: CRV | Bruto: +0.006158 WPOL
+⏱️  Tiempo de Lectura Escáner: 7458ms
+🚀 INICIANDO COMBATE PGA (Hit #1/2)...
+✍️  TX firmada sin simulación en 517ms. Propina: 500 Gwei.
+📡 Inyectando en Mempool a través de 4 RPCs...
+⚡ Primer Nodo aceptó la inyección en 824ms. Hash: 0x48d6305d0974266c19292ce2e59d9d4d926a5e56adfd6e9747ac90a5adcf371f
+⏳ Esperando a que el validador forje el bloque...
+
+🎉 ¡COMBATE GANADO Y CICLO CERRADO EN EL BLOQUE 84798263!
+
+====== 🛡️ BLACK BOX / COMBAT FORENSICS ======
+{
+  "run": 1,
+  "timestamp": "2026-03-28T16:49:22.249Z",
+  "route": "SushiV2->QuickV3",
+  "pair": "CRV",
+  "gross_profit_expected": 0.006158390619457496,
+  "latencies_ms": {
+    "scan_time": 7458,
+    "signing_time": 517,
+    "broadcast_acceptance": 824,
+    "block_confirmation": 6679
+  },
+  "gas_metrics": {
+    "maxFeePerGas_Gwei": "720.29116693",
+    "bribe_Gwei": "500.0",
+    "gas_used": "245784",
+    "actual_gas_cost_WPOL": "0.149704957988257056"
+  },
+  "blockchain": {
+    "hash": "0x48d6305d0974266c19292ce2e59d9d4d926a5e56adfd6e9747ac90a5adcf371f",
+    "block": 84798263,
+    "status": "REVERT_ONCHAIN"
+  }
+}
+===============================================
+
+.
+
+[2026-03-28T16:49:30.881Z] 🎯 MÍNIMO POSITIVO DETECTADO!
+👉 Ruta: SushiV2->QuickV3 | Pair: CRV | Bruto: +0.005764 WPOL
+⏱️  Tiempo de Lectura Escáner: 6618ms
+🚀 INICIANDO COMBATE PGA (Hit #2/2)...
+✍️  TX firmada sin simulación en 543ms. Propina: 500 Gwei.
+📡 Inyectando en Mempool a través de 4 RPCs...
+⚡ Primer Nodo aceptó la inyección en 668ms. Hash: 0x18f64999433716a4a3b582c593143eba62787c3d1175a5dd27d7e3c954dcfd51
+⏳ Esperando a que el validador forje el bloque...
+
+🎉 ¡COMBATE GANADO Y CICLO CERRADO EN EL BLOQUE 84798271!
+
+====== 🛡️ BLACK BOX / COMBAT FORENSICS ======
+{
+  "run": 2,
+  "timestamp": "2026-03-28T16:49:38.416Z",
+  "route": "SushiV2->QuickV3",
+  "pair": "CRV",
+  "gross_profit_expected": 0.005764424314453598,
+  "latencies_ms": {
+    "scan_time": 6618,
+    "signing_time": 543,
+    "broadcast_acceptance": 668,
+    "block_confirmation": 6320
+  },
+  "gas_metrics": {
+    "maxFeePerGas_Gwei": "717.494299806",
+    "bribe_Gwei": "500.0",
+    "gas_used": "245784",
+    "actual_gas_cost_WPOL": "0.149832620815456656"
+  },
+  "blockchain": {
+    "hash": "0x18f64999433716a4a3b582c593143eba62787c3d1175a5dd27d7e3c954dcfd51",
+    "block": 84798271,
+    "status": "REVERT_ONCHAIN"
+  }
+}
+===============================================
+
+✅ LÍMITE ALCANZADO (2 DISPAROS). SISTEMA DETENIDO CON ÉXITO.
