@@ -1,0 +1,23 @@
+Objetivo: Crear un bot de arbitraje que no compita por la primera oportunidad, sino que aproveche la oleada de correcciones de precios generada por otros bots.
+
+Instrucciones:
+1. Recolecta información sobre:
+   - Pares de tokens más líquidos y conectados (grafo de liquidez).
+   - Cómo se propagan las variaciones de precios entre pares unidos.
+   - Ejemplos históricos de oleadas de bots en pools grandes (USDC/DAI, ETH/USDC, MATIC/USDC).
+2. Modela la oleada:
+   - Representa cada token como un nodo y cada par como un borde con reservas.
+   - Simula cómo un cambio inicial en un pool se propaga a los demás.
+   - Identifica el segundo y tercer efecto en la cadena de propagación.
+3. Define reglas para el bot:
+   - No entrar en la primera oportunidad (alta competencia).
+   - Detectar sobrecorrecciones o pares secundarios afectados.
+   - Ejecutar operaciones programadas en intervalos definidos.
+4. Escalabilidad:
+   - Diseña cómo el bot puede monitorear múltiples pares conectados sin depender de latencia extrema.
+   - Usa un servidor central para cachear precios y distribuir señales.
+5. Reporta:
+   - Pares analizados.
+   - Simulación de oleada.
+   - Oportunidades secundarias detectadas.
+   - Estrategia de entrada del bot.
